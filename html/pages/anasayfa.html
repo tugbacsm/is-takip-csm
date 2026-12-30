@@ -1,0 +1,81 @@
+<div class="anasayfa-sayfasi">
+
+    <section class="karsilama">
+        <div>
+            <div id="bugunun-tarihi" class="karsilama-tarih"></div>
+            <h1 id="hosgeldin-baslik">Merhaba!</h1>
+            <p id="hosgeldin-aciklama"></p>
+        </div>
+    </section>
+
+    <div id="anasayfa-gorev-kapsami-alani" class="anasayfa-gorev-kapsami" hidden>
+        <label for="anasayfa-gorev-kapsami">Görev kapsamı</label>
+        <select id="anasayfa-gorev-kapsami">
+            <option value="all">Tüm ekip</option>
+            <option value="mine">Bana atananlar</option>
+        </select>
+    </div>
+
+    <section class="ozet-kartlar">
+
+        <div class="ozet-kart kart-lacivert">
+            <div id="toplam-calisan" class="ozet-sayi">0</div>
+            <div class="ozet-baslik">Toplam Çalışan</div>
+        </div>
+
+        <div class="ozet-kart kart-gri">
+            <div id="bekleyen-gorev" class="ozet-sayi">0</div>
+            <div class="ozet-baslik">Bekleyen</div>
+        </div>
+
+        <div class="ozet-kart kart-sari">
+            <div id="devam-gorev" class="ozet-sayi">0</div>
+            <div class="ozet-baslik">Devam Eden</div>
+        </div>
+
+        <div class="ozet-kart kart-yesil">
+            <div id="tamamlanan-gorev" class="ozet-sayi">0</div>
+            <div class="ozet-baslik">Tamamlanan</div>
+        </div>
+
+        <div class="ozet-kart kart-kirmizi">
+            <div id="geciken-gorev" class="ozet-sayi">0</div>
+            <div class="ozet-baslik">Geciken</div>
+        </div>
+
+    </section>
+
+    <section class="ana-alt">
+
+        <div class="ana-kutu">
+            <h3>Genel İlerleme</h3>
+
+            <div class="ilerleme-ust">
+                <span id="ilerleme-metni">0 / 0 görev tamamlandı</span>
+                <strong id="ilerleme-yuzdesi">%0</strong>
+            </div>
+
+            <div class="ilerleme-cubuk">
+                <div id="ilerleme-dolgu" class="ilerleme-dolgu" style="width: 0%;"></div>
+            </div>
+        </div>
+
+        <div class="ana-kutu">
+            <h3>Yaklaşan Görevler</h3>
+            <div id="yaklasan-gorevler">
+                <p class="bos-mesaj">Görevler yükleniyor...</p>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="ana-kutu yetenek-kutusu">
+        <h3>Çalışan Yetenekleri</h3>
+        <div id="calisan-yetenekleri">
+            <p class="bos-mesaj">Yetenek bilgileri yükleniyor...</p>
+        </div>
+    </section>
+
+    <div id="anasayfa-mesaj" class="alert" hidden></div>
+
+</div>

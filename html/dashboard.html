@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>İş Takip Sistemi</title>
+
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+
+    <link rel="stylesheet" href="../css/pages/anasayfa.css">
+    <link rel="stylesheet" href="../css/pages/calisanlar.css">
+    <link rel="stylesheet" href="../css/pages/gorevler.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+        
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+                <img src="../photos/logo.jpg" alt="Logo">
+                <h2>İş Takip Sistemi</h2>
+            </div>
+
+            <nav class="sidebar-menu">
+
+                <button class="menu-item active" data-page="anasayfa">
+                    Ana Sayfa
+                </button>
+
+                <button class="menu-item" data-page="calisanlar">
+                    Çalışanlar
+                </button>
+
+                <button class="menu-item" data-page="gorevler">
+                    Görevler
+                </button>
+
+            </nav>
+
+            <button id="cikis-btn" class="logout-btn">
+                Çıkış Yap
+            </button>
+
+        </aside>
+        <main class="main-content">
+
+            <header class="content-header">
+                <h2 id="sayfa-basligi">Ana Sayfa</h2>
+                <span id="kullanici-adi">Hoş geldiniz</span>
+            </header>
+
+            <section id="icerik-alani">
+                <p>Yükleniyor...</p>
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="../js/pages/anasayfa.js"></script>
+    <script src="../js/pages/calisanlar.js"></script>
+    <script src="../js/pages/gorevler.js"></script>
+<script src="../js/dashboard.js"></script>
+</body>
+</html>

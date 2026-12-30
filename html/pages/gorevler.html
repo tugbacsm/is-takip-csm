@@ -1,0 +1,192 @@
+<div class="gorevler-sayfasi">
+
+    <div class="sayfa-ust">
+        <div>
+            <h2>Görev Yönetimi</h2>
+            <p>Görevleri oluşturabilir ve takip edebilirsiniz.</p>
+        </div>
+
+        <button id="yeni-gorev-btn" class="btn-primary">
+            + Yeni Görev
+        </button>
+    </div>
+
+    <div id="gorev-form-alani" class="gorev-form-karti" hidden>
+
+        <h3 id="form-baslik">Yeni Görev Oluştur</h3>
+
+        <form id="gorev-form">            
+
+            <input type="hidden" id="gorev-id">
+            
+            <div class="form-grup">
+                <label>Görev Başlığı</label>
+                <input type="text" id="gorev-baslik"
+                       placeholder="Görev başlığını girin" required>
+            </div>
+
+            <div class="form-grup">
+                <label>Görev Açıklaması</label>
+                <textarea id="gorev-aciklama"
+                          placeholder="Görev detaylarını girin"></textarea>
+            </div>
+
+            <div class="form-grup">
+                <label for="gorev-ust-gorev">Üst Görev (isteğe bağlı)</label>
+                <select id="gorev-ust-gorev">
+                    <option value="">Üst görev yok</option>
+                </select>
+            </div>
+
+            <fieldset class="form-grup gorev-coklu-secim">
+                <legend>Atanacak Çalışanlar</legend>
+                
+                <div id="gorev-calisan-secimleri" class="coklu-secim-listesi"
+                     role="group" aria-label="Atanacak çalışanları seçin"></div>
+                <small>Seçmek veya seçimi kaldırmak için kişiye tıklayın.</small>
+            </fieldset>
+
+            <fieldset class="form-grup gorev-coklu-secim">
+                <legend>İlgili Departmanlar</legend>
+                
+                <div id="gorev-departman-secimleri" class="coklu-secim-listesi"
+                     role="group" aria-label="Görevle ilgili departmanları seçin"></div>
+                <small>Seçmek veya seçimi kaldırmak için departmana tıklayın.</small>
+            </fieldset>
+
+            <div class="form-grup">
+                <label>Teslim Tarihi</label>
+                <input type="date" id="gorev-tarih" required>
+            </div>
+
+            <div class="form-grup">
+                <label>Görev Durumu</label>
+                <select id="gorev-durum">
+                    <option value="Bekliyor">Bekliyor</option>
+                    <option value="Devam Ediyor">Devam Ediyor</option>
+                    <option value="Tamamlandı">Tamamlandı</option>
+                </select>
+            </div>
+
+            <div class="form-grup">
+                <label for="gorev-oncelik">Öncelik</label>
+                <select id="gorev-oncelik" required>
+                    <option value="Düşük">Düşük</option>
+                    <option value="Orta" selected>Orta</option>
+                    <option value="Yüksek">Yüksek</option>
+                </select>
+            </div>
+
+            <div class="form-butonlar">
+                <button type="submit" class="btn-primary">
+                    Kaydet
+                </button>
+
+                <button type="button" id="form-iptal-btn" class="btn-secondary">
+                    İptal
+                </button>
+            </div>
+
+        </form>
+    </div>
+
+    <div class="gorev-filtre-karti">
+        <div class="gorev-filtreler">
+            <label>
+                Görev ara
+                <input id="gorev-ara" type="search" placeholder="Başlık veya açıklama">
+            </label>
+
+            <label>
+                Durum
+                <select id="gorev-filtre-durum">
+                    <option value="">Tüm durumlar</option>
+                    <option value="Bekliyor">Bekliyor</option>
+                    <option value="Devam Ediyor">Devam Ediyor</option>
+                    <option value="Tamamlandı">Tamamlandı</option>
+                </select>
+            </label>
+
+            <label id="gorev-kapsam-filtre-alani" hidden>
+                Görev kapsamı
+                <select id="gorev-filtre-kapsam">
+                    <option value="all">Tüm görevler</option>
+                    <option value="mine">Bana atananlar</option>
+                </select>
+            </label>
+
+            <label id="gorev-calisan-filtre-alani" hidden>
+                Çalışan
+                <select id="gorev-filtre-calisan">
+                    <option value="">Tüm çalışanlar</option>
+                </select>
+            </label>
+
+            <label>
+                Sıralama
+                <select id="gorev-siralama">
+                    <option value="priority">Öncelik: yüksekten düşüğe</option>
+                    <option value="date">Teslim tarihi: yakın önce</option>
+                </select>
+            </label>
+
+            <label>
+                Öncelik
+                <select id="gorev-filtre-oncelik">
+                    <option value="">Tüm öncelikler</option>
+                    <option value="Düşük">Düşük</option>
+                    <option value="Orta">Orta</option>
+                    <option value="Yüksek">Yüksek</option>
+                </select>
+            </label>
+
+            <label>
+                Teslim tarihi (başlangıç)
+                <input id="gorev-filtre-baslangic" type="date">
+            </label>
+
+            <label>
+                Teslim tarihi (bitiş)
+                <input id="gorev-filtre-bitis" type="date">
+            </label>
+
+            <button id="gorev-filtre-temizle" class="btn-secondary" type="button">
+                Filtreleri temizle
+            </button>
+        </div>
+
+        <div class="gorev-gorunum-kontrolu" role="group" aria-label="Görev görünümü">
+            <button id="gorev-liste-gorunumu" class="gorunum-secili" type="button"
+                    aria-pressed="true">Liste</button>
+            <button id="gorev-takvim-gorunumu" type="button"
+                    aria-pressed="false">Takvim</button>
+        </div>
+    </div>
+
+    <div id="gorev-liste-karti" class="gorev-liste-karti">
+
+        <h3>Görev Listesi</h3>
+
+        <div id="gorev-listesi">
+            <p>Görevler yükleniyor...</p>
+        </div>
+
+    </div>
+
+    <section id="gorev-takvim-karti" class="gorev-takvim-karti" hidden>
+        <div class="takvim-ust">
+            <button id="takvim-onceki-ay" type="button" aria-label="Önceki ay">‹</button>
+            <h3 id="takvim-ay-basligi"></h3>
+            <button id="takvim-sonraki-ay" type="button" aria-label="Sonraki ay">›</button>
+        </div>
+        <div class="takvim-hafta-gunleri" aria-hidden="true">
+            <span>Pzt</span><span>Sal</span><span>Çar</span><span>Per</span>
+            <span>Cum</span><span>Cmt</span><span>Paz</span>
+        </div>
+        <div id="takvim-gunleri" class="takvim-gunleri"></div>
+        <p class="takvim-notu">Takvimde yalnızca teslim tarihi olan görevler gösterilir.</p>
+    </section>
+    
+    <div id="gorev-mesaj" class="alert" hidden></div>
+
+</div>

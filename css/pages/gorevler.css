@@ -1,0 +1,413 @@
+.gorevler-sayfasi {
+    display: flex;                                                 
+    flex-direction: column;                                    
+    gap: 22px;                                         
+}
+
+.sayfa-ust {
+                                                                 
+    display: flex;                                               
+    justify-content: space-between;                                            
+    align-items: center;                              
+}
+
+.sayfa-ust h2 {
+    margin: 0 0 6px;                                                             
+}
+
+.sayfa-ust p {
+    color: #777;                                 
+    margin: 0;                                                
+}
+
+.gorev-form-karti,
+.gorev-liste-karti,
+.gorev-filtre-karti,
+.gorev-takvim-karti {
+                                                                 
+    background: #fff;                             
+    padding: 25px;                                          
+    border-radius: 12px;                              
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);                                     
+}
+
+.gorev-form-karti h3,
+.gorev-liste-karti h3,
+.gorev-takvim-karti h3 {
+    margin-top: 0;                                                
+    margin-bottom: 20px;                                                
+}
+
+.form-grup {
+                                                                                       
+    display: flex;                                               
+    flex-direction: column;                                  
+    gap: 8px;                                          
+    margin-bottom: 17px;                                         
+}
+
+.form-grup label {
+    font-weight: 600;                         
+    font-size: 14px;                                 
+}
+
+.form-grup input,
+.form-grup select,
+.form-grup textarea {
+                                                                                        
+    padding: 12px;                                                   
+    border: 1px solid #ddd;                                            
+    border-radius: 7px;                                   
+    font-size: 14px;                                          
+    width: 100%;                                        
+    box-sizing: border-box;                                                    
+}
+
+.form-grup textarea {
+                                                                                         
+    min-height: 90px;                                                    
+    resize: vertical;                                                                  
+}
+
+.gorev-coklu-secim {
+                                                                                              
+    min-width: 0;                                                
+    padding: 0;                                                         
+    border: 0;                                                        
+}
+
+.gorev-coklu-secim legend {
+    margin-bottom: 8px;                                                   
+    font-size: 14px;                                         
+    font-weight: 600;                                
+}
+
+.coklu-secim-listesi {
+                                                                                                                    
+                                                                                                          
+    display: grid;                                         
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));                                                     
+    gap: 5px;                                                
+    max-height: 180px;                                                     
+    overflow-y: auto;                                               
+    padding: 8px;                                               
+    border: 1px solid #ddd;                                       
+    border-radius: 7px;                                         
+}
+
+.coklu-secim-satiri {
+                                                                                              
+    display: flex;                                            
+    align-items: center;                                      
+    gap: 9px;                                          
+    padding: 8px;                                                     
+    border-radius: 6px;                                 
+    cursor: pointer;                                             
+    font-size: 14px;                                      
+    font-weight: 400;                                 
+}
+
+.coklu-secim-satiri:hover {
+    background: #f3f4f6;                                                        
+}
+
+                                                                                  
+.coklu-secim-satiri input {
+    width: auto;                                             
+    margin: 0;                                               
+    padding: 0;                                   
+    border: 0;                                  
+    accent-color: #4f46e5;                                                       
+}
+
+.form-grup small {
+                                                                         
+    color: #6b7280;                                          
+    font-size: 12px;                                         
+}
+
+.gorev-filtreler {
+                                                                                                                                                                                    
+    display: grid;                                             
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));                                                                     
+    gap: 14px;                                           
+    align-items: end;                                                      
+}
+
+.gorev-filtreler label {
+                                                           
+    display: flex;                                                    
+    flex-direction: column;                                           
+    gap: 7px;                                                
+    font-size: 13px;                                      
+    font-weight: 600;                                     
+}
+
+.gorev-filtreler input,
+.gorev-filtreler select {
+                                                                                     
+    min-width: 0;                                                          
+    width: 100%;                                      
+    box-sizing: border-box;                                                   
+    padding: 10px;                                                  
+    border: 1px solid #ddd;                                         
+    border-radius: 7px;                                 
+    font: inherit;                                               
+}
+
+.gorev-filtreler .btn-secondary {
+    min-height: 40px;                                                             
+}
+
+.gorev-gorunum-kontrolu {
+                                                                 
+    display: flex;                                       
+    gap: 8px;                                          
+    margin-top: 18px;                                                      
+}
+
+.gorev-gorunum-kontrolu button,
+.takvim-ust button {
+                                                                
+    padding: 8px 14px;                                            
+    border: 1px solid #d1d5db;                               
+    border-radius: 7px;                                  
+    background: #fff;                              
+    color: #374151;                                    
+    cursor: pointer;                                           
+    font-weight: 600;                               
+}
+
+.gorev-gorunum-kontrolu button.gorunum-secili {
+                                                                           
+    border-color: #3730a3;                                        
+    background: #e0e7ff;                                        
+    color: #3730a3;                                            
+}
+
+.form-butonlar {
+                                                       
+    display: flex;                                             
+    gap: 10px;                                    
+}
+
+.btn-primary,
+.btn-secondary {
+    border: none;                                               
+    padding: 11px 18px;                                            
+    border-radius: 7px;                               
+    cursor: pointer;                               
+    font-weight: 600;                               
+}
+
+.btn-primary {
+    background: #4f46e5;                                           
+    color: white;                                       
+}
+
+.btn-secondary {
+    background: #e5e7eb;                                       
+    color: #333;                                       
+}
+
+.gorev-satiri {
+                                                                                        
+    display: flex;                                                        
+    justify-content: space-between;                                               
+    align-items: center;                                   
+    padding: 16px;                                             
+    border-bottom: 1px solid #eee;                                          
+    gap: 15px;                                                  
+}
+
+.gorev-satiri:last-child {
+    border-bottom: none;                                              
+}
+
+.gorev-bilgi h4 {
+    margin: 0 0 6px;                                                    
+}
+
+.gorev-bilgi p {
+    margin: 4px 0;                                                    
+    color: #777;                                 
+    font-size: 13px;                                                  
+}
+
+.gorev-islemleri {
+                                                                    
+    display: flex;                                            
+    gap: 8px;                                        
+}
+
+.gorev-islemleri button {
+    padding: 8px 12px;                                            
+    border: none;                                            
+    border-radius: 6px;                               
+    cursor: pointer;                               
+}
+
+.gorev-duzenle {
+    background: #e0e7ff;                                           
+    color: #3730a3;                                              
+}
+
+.gorev-sil {
+    background: #fee2e2;                                          
+    color: #991b1b;                                             
+}
+
+.gorev-durum-etiketi {
+                                                                
+    display: inline-block;                                                            
+    padding: 5px 9px;                                           
+    border-radius: 15px;                                
+    font-size: 12px;                                 
+    background: #eee;                                    
+}
+
+.gorev-oncelik-etiketi {
+                                                                                            
+    display: inline-block;                                                 
+    margin-left: 6px;                                              
+    padding: 5px 9px;                                  
+    border-radius: 15px;                                       
+    font-size: 12px;                                     
+    font-weight: 600;                                 
+}
+
+.oncelik-dusuk {
+                                                                                    
+    background: #dcfce7;                                                  
+    color: #166534;                                          
+}
+
+.oncelik-orta {
+    background: #fef3c7;                                       
+    color: #92400e;                                                   
+}
+
+.oncelik-yuksek {
+    background: #fee2e2;                                            
+    color: #991b1b;                                             
+}
+
+.takvim-ust {
+                                                                  
+    display: flex;                                                  
+    justify-content: center;                                             
+    align-items: center;                                        
+    gap: 18px;                                                        
+}
+
+.takvim-ust h3 {
+    min-width: 190px;                                                   
+    margin: 0;                                              
+    text-align: center;                                       
+    text-transform: capitalize;                                                       
+}
+
+.takvim-hafta-gunleri,
+.takvim-gunleri {
+                                                          
+                                                                                                         
+    display: grid;                                   
+    grid-template-columns: repeat(7, minmax(0, 1fr));                                         
+}
+
+.takvim-hafta-gunleri {
+    margin-top: 20px;                                                        
+    border: 1px solid #e5e7eb;                                                     
+    border-bottom: 0;                                                               
+    background: #f9fafb;                                               
+}
+
+.takvim-hafta-gunleri span {
+    padding: 10px 4px;                                           
+    color: #4b5563;                                  
+    font-size: 12px;                                       
+    font-weight: 700;                               
+    text-align: center;                                     
+}
+
+.takvim-gun {
+                                                                                             
+    min-height: 112px;                                                 
+    padding: 8px;                                                     
+    border: 1px solid #e5e7eb;                                                                
+    margin: 0 -1px -1px 0;                                                        
+    overflow: hidden;                                     
+}
+
+.takvim-gun-bos {
+                                                                    
+    background: #f9fafb;                                                     
+}
+
+.takvim-gun-sayi {
+    margin-bottom: 6px;                                                     
+    color: #374151;                                    
+    font-size: 13px;                                    
+    font-weight: 700;                                 
+}
+
+.takvim-gorev {
+                                                                                                   
+    margin-top: 5px;                                                     
+    padding: 5px 7px;                                            
+    border-left: 3px solid #d9a91e;                                                
+    border-radius: 4px;                                              
+    background: #fffbeb;                                       
+    color: #374151;                                   
+    font-size: 11px;                                                       
+    overflow-wrap: anywhere;                                                 
+}
+
+.takvim-gorev-yuksek {
+                                                                                   
+    border-left-color: #dc2626;                                            
+    background: #fef2f2;                                                   
+}
+
+.takvim-gorev-dusuk {
+    border-left-color: #16a34a;                                         
+    background: #f0fdf4;                                                
+}
+
+.takvim-gorev small {
+    display: block;                                          
+    margin-top: 3px;                                                 
+    color: #6b7280;                                      
+}
+
+.takvim-notu {
+    margin: 14px 0 0;                                                                    
+    color: #6b7280;                                
+    font-size: 12px;                                
+}
+
+[hidden] {
+                                                                                                    
+    display: none !important;                                                      
+}
+                                                                                                  
+@media (max-width: 650px) {
+    .gorev-filtre-karti,
+    .gorev-takvim-karti {
+        padding: 16px;                                                             
+    }
+
+    .takvim-gun {
+        min-height: 78px;                                                    
+        padding: 5px;                                          
+    }
+
+    .takvim-gorev {
+        padding: 4px;                                                
+        font-size: 10px;                                      
+    }
+
+    .takvim-hafta-gunleri span {
+        font-size: 10px;                                            
+    }
+}

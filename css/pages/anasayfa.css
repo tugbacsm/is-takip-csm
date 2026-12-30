@@ -1,0 +1,245 @@
+.anasayfa-sayfasi {
+    display: flex;                                                
+    flex-direction: column;                                            
+    gap: 24px;                                      
+}
+                                                                                              
+.karsilama {
+    position: relative;                                                         
+    overflow: hidden;                                                           
+    padding: 28px 32px;                                                             
+    border-radius: 12px;                                 
+    background: linear-gradient(135deg, #101831 0%, #1B2545 100%);                                                
+}
+                                                                                                                           
+.karsilama::after {
+    content: "";                                                      
+    position: absolute;                                                         
+    top: -70px;                                         
+    right: -50px;                                         
+    width: 220px;                                 
+    height: 220px;                                  
+    border-radius: 50%;                                     
+    background: rgba(217, 169, 30, 0.12);                                    
+}
+                                                                                                          
+.karsilama > div {
+    position: relative;                                                
+    z-index: 1;                                         
+}
+                                                                   
+.karsilama-tarih {
+    margin-bottom: 6px;                                                   
+    font-size: 13px;                          
+    font-weight: 600;                                        
+    letter-spacing: 0.4px;                                      
+    text-transform: uppercase;                                                        
+    color: #F2C14E;                                   
+}
+                                                                                        
+.karsilama h1 {
+    margin-bottom: 6px;                                              
+    font-size: 28px;                                   
+    color: #FFFFFF;                                              
+}
+
+.karsilama p {
+    margin: 0;                                                                     
+    color: #C5CBDA;                                       
+    font-size: 14px;                                        
+}
+                                                                                           
+.anasayfa-gorev-kapsami {
+    display: flex;                                                  
+    justify-content: flex-end;                                 
+    align-items: center;                                    
+    gap: 10px;                                                   
+    margin-top: -12px;                                             
+    color: #374151;                                     
+    font-size: 13px;                                     
+    font-weight: 600;                                            
+}
+                                                                                         
+.anasayfa-gorev-kapsami select {
+    min-width: 170px;                                         
+    padding: 9px 12px;                                                                 
+    border: 1px solid #D1D5DB;                                    
+    border-radius: 7px;                                 
+    background: #FFFFFF;                                            
+    color: #17213D;                                        
+    font: inherit;                                              
+}
+                                                                                              
+.anasayfa-gorev-kapsami[hidden] {
+    display: none;                                                             
+}
+                                                                                                        
+.ozet-kartlar {
+    display: grid;                                      
+    grid-template-columns: repeat(5, 1fr);                                       
+    gap: 16px;                                                  
+}
+                                                                                          
+.ozet-kart {
+    padding: 18px 20px;                                                    
+    background-color: #FFFFFF;                             
+    border: 1px solid #E7E9EF;                                        
+    border-left: 4px solid #17213D;                                             
+    border-radius: 10px;                              
+    box-shadow: 0 2px 8px rgba(23, 33, 61, 0.04);                                     
+}
+                                                             
+.ozet-sayi {
+    font-size: 32px;                                 
+    font-weight: 700;                                    
+    line-height: 1.1;                                                    
+    color: #17213D;                                 
+}
+                                                       
+.ozet-baslik {
+    margin-top: 6px;                                        
+    font-size: 13px;                                           
+    color: #747E90;                                         
+}
+                                                                                                                                                                                                                           
+.kart-lacivert { border-left-color: #17213D; }                                           
+.kart-gri { border-left-color: #9CA3AF; }                                      
+.kart-sari { border-left-color: #D9A91E; }                                       
+.kart-yesil { border-left-color: #16A34A; }                                        
+.kart-kirmizi { border-left-color: #DC2626; }                                          
+.kart-kirmizi .ozet-sayi { color: #DC2626; }                                           
+                                                                                                                                                        
+.ana-alt {
+    display: grid;                                                    
+    grid-template-columns: 1fr 1.6fr;                                                       
+    gap: 16px;                                        
+}
+                                                                      
+.ana-kutu {
+    padding: 22px 24px;                                                   
+    background-color: #F9FAFB;                                     
+    border: 1px solid #E7E9EF;                                       
+    border-radius: 10px;                               
+}
+                                                          
+.ana-kutu h3 {
+    margin-bottom: 16px;                                                 
+    font-size: 16px;                                           
+    color: #17213D;                                     
+}
+                                                                                       
+.yetenek-listesi {
+    display: grid;                                           
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));                                                             
+    gap: 12px;                                            
+}
+                                                                      
+.yetenek-kisi {
+    padding: 14px;                                                  
+    border: 1px solid #E7E9EF;                                             
+    border-radius: 8px;                              
+    background: #FFFFFF;                                   
+}
+                                                           
+.yetenek-kisi-adi {
+    color: #17213D;                                   
+    font-size: 14px;                                        
+}
+                                                                               
+.yetenek-kisi-bilgisi {
+    margin: 6px 0 0;                                                    
+    color: #747E90;                                             
+    font-size: 13px;                                          
+    line-height: 1.5;                                                          
+    overflow-wrap: anywhere;                                                       
+}
+                                                                       
+.ilerleme-ust {
+    display: flex;                                                    
+    justify-content: space-between;                                     
+    align-items: baseline;                                                 
+    margin-bottom: 10px;                                                         
+    font-size: 14px;                                                 
+    color: #374151;                                          
+}
+                                                                            
+.ilerleme-ust strong {
+    font-size: 22px;                                            
+    color: #17213D;                                  
+}
+                                                                                                                                                                                                                                  
+.ilerleme-cubuk {
+    height: 10px;                                           
+    overflow: hidden;                                               
+    border-radius: 20px;                               
+    background-color: #E0E3E9;                                                
+}
+                                                                                                                                                                            
+.ilerleme-dolgu {
+    height: 100%;                                                    
+    border-radius: 20px;                                                   
+    background: linear-gradient(90deg, #D9A91E, #F2C14E);                                         
+    transition: width 0.3s ease;                                                     
+}
+                                                                                          
+.yaklasan-satir {
+    display: flex;                                               
+    justify-content: space-between;                                         
+    align-items: center;                                   
+    gap: 12px;                                           
+    padding: 12px 0;                                                     
+    border-bottom: 1px solid #E7E9EF;                                          
+}
+                                                      
+.yaklasan-satir:last-child {
+    border-bottom: none;                                                  
+}
+                                                 
+.yaklasan-baslik {
+    font-size: 14px;                                           
+    font-weight: 600;                                          
+    color: #17213D;                                   
+}
+                                                                               
+.yaklasan-alt {
+    margin-top: 2px;                                                          
+    font-size: 12px;                                   
+    color: #747E90;                                       
+}
+                                                                    
+.yaklasan-tarih {
+    font-size: 13px;                                    
+    white-space: nowrap;                                             
+    color: #374151;                                
+}                                                                             
+.etiket-gecikti {
+    display: inline-block;                                                                    
+    margin-left: 6px;                                                  
+    padding: 2px 8px;                                             
+    font-size: 12px;                                  
+    font-weight: 600;                               
+    color: #DC2626;                                
+    background-color: #FEF2F2;                                          
+    border-radius: 20px;                                       
+}
+                                                                                                
+.bos-mesaj {
+    font-size: 14px;                                                  
+    color: #747E90;                                  
+}
+                                                                                                                                                                                              
+@media (max-width: 1100px) {
+    .ozet-kartlar {
+        grid-template-columns: repeat(3, 1fr);                                            
+    }
+
+    .ana-alt {
+        grid-template-columns: 1fr;                                             
+    }
+}
+                                                                                                                                                            
+@media (max-width: 550px) {
+    .ozet-kartlar {
+        grid-template-columns: repeat(2, 1fr);                                                     
+    }
+}

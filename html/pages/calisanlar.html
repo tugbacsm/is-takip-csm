@@ -1,0 +1,88 @@
+<div class="calisanlar-sayfasi">
+
+    <div class="sayfa-ust">
+        <h1>Çalışan Yönetimi</h1>
+
+        <button id="yeni-calisan-btn" class="btn-altin">
+            + Yeni Çalışan
+        </button>
+    </div>
+
+    <div id="calisan-mesaj" class="alert" hidden></div>
+    
+    <form id="calisan-form" class="form-kart" hidden>
+
+        <h3 id="form-baslik">Yeni Çalışan</h3>
+
+        <div class="form-satir">
+            <div class="form-group">
+                <label for="cf-ad">Ad</label>
+                <input type="text" id="cf-ad" maxlength="50" required>
+            </div>
+
+            <div class="form-group">
+                <label for="cf-soyad">Soyad</label>
+                <input type="text" id="cf-soyad" maxlength="50" required>
+            </div>
+
+            <div class="form-group">
+                <label for="cf-email">E-posta</label>
+                <input type="email" id="cf-email" maxlength="120" required>
+            </div>
+
+            <div class="form-group">
+                <label for="cf-telefon">Telefon</label>
+                <input type="text" id="cf-telefon" maxlength="20">
+            </div>
+
+            <div class="form-group">
+                <label for="cf-yetenekler">Yetenekler (virgülle ayırın)</label>
+                <input type="text" id="cf-yetenekler" maxlength="500"
+                       placeholder="Örn. SQL, Java, Node.js">
+            </div>
+
+            <div class="form-group">
+                <label for="cf-departman">Departman</label>
+                <select id="cf-departman" required>
+                    <option value="">Departman seçin</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="cf-sifre" id="cf-sifre-etiket">Şifre</label>
+                <input type="password" id="cf-sifre" autocomplete="new-password">
+            </div>
+        </div>
+
+        <div class="form-butonlar">
+            <button type="submit" class="btn-altin">Kaydet</button>
+            <button type="button" id="form-iptal" class="btn-kucuk">Vazgeç</button>
+        </div>
+
+    </form>
+
+    <div class="tablo-kap" id="calisan-tablo">
+
+        <table class="tablo">
+
+            <thead>
+                <tr>
+                    <th>Ad Soyad</th>
+                    <th>E-posta</th>
+                    <th>Telefon</th>
+                    <th>Yetenekler</th>
+                    <th>Departman</th>
+                    <th>İşlem</th>
+                </tr>
+            </thead>            
+            <tbody id="calisan-tablo-govde">
+                <tr>
+                    <td colspan="6">Çalışanlar yükleniyor...</td>
+                </tr>
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
