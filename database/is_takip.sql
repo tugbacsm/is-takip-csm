@@ -73,7 +73,7 @@ CREATE TABLE `task_assignees` (
   `task_id` int NOT NULL,
   `employee_id` int NOT NULL,
   PRIMARY KEY (`task_id`,`employee_id`),
-  KEY `employee_id` (`employee_id)`
+  KEY `employee_id` (`employee_id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_turkish_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
